@@ -1,0 +1,16 @@
+[server]
+# Stops Streamlit's file watcher from scanning every installed library
+# (it printed harmless "No module named 'torchvision'" tracebacks from transformers).
+fileWatcherType = "none"
+
+[theme]
+base = "dark"
+primaryColor = "#7657FF"
+backgroundColor = "#080A12"
+secondaryBackgroundColor = "#0D1020"
+textColor = "#F5F6FF"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#101426"
+secondaryBackgroundColor = "#151A2D"
