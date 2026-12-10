@@ -35,7 +35,7 @@ USER_TEMPLATE = """Retrieved context:
 
 Question: {question}
 
-Answer using only the retrieved context. If the context does not contain the answer, say: "{not_found}" """
+Answer using only the retrieved context. If the context does not contain the answer, say: "{not_found}" Do not invent facts."""
 
 _REFUSAL_PATTERNS = re.compile(
     r"could not find this information|not (available|present|mentioned|found) in the (provided )?(dataset|context)"
